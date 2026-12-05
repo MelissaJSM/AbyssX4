@@ -1,0 +1,4 @@
+﻿AbyssX4 타이틀 호명 / Title call
+
+Abyss X Four! 전 구절을 Qwen3-TTS CustomVoice 1.7B의 영어 Aiden 화자로 한 번에 합성했다. 클리셰X4의 채택 테이크 marquee를 발성·길이·강세의 참고 자료로 삼았다.
+테이크 downbeat, seed 50772. 타이틀 효과음에는 북미 Mega Man X4 로고의 타격과 울림을 편집해 사용했다. 원작 게임 음원 CAPCOM, 어비스X4 팬 프로젝트 타이틀 편집.

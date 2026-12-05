@@ -1,0 +1,23 @@
+{
+  "version": "1.1.5",
+  "tag": "v1.1.5",
+  "platform": "Windows / Steam",
+  "app_id": 743890,
+  "steam_build": 21253628,
+  "editions": {
+    "us": {
+      "x": "Shizuki Toa",
+      "zero": "Cogane Rang"
+    },
+    "jp": {
+      "x": "Hanayo Hiyori",
+      "zero": "Tokino Mary"
+    }
+  },
+  "package": {
+    "filename": "AbyssX4_Steam_1.1.5.zip",
+    "size": 28777053,
+    "sha256": "9e051587fac882763790b3c3546dbfaf9bc9665a7c19efcf2494c7f618c25c1a"
+  },
+  "trailer": "https://youtu.be/x8h-JcbRhfE"
+}

@@ -1,0 +1,12 @@
+﻿어비스X4 제작 및 사용 자료
+
+Mega Man X4 / Rockman X4와 Mega Man X Legacy Collection은 CAPCOM의 게임입니다. 시즈키 토아, 하나요 히요리, 코가네 랑, 토키노 메리는 스텔라이브 어비스 소속 캐릭터입니다. 어비스X4는 팬 제작 모드입니다.
+클리셰X4 프로젝트의 파일 검증·한글 표시 및 장면별 제작 방식을 이어받았습니다. 어비스X4의 변경분을 순정 Steam 게임과 결합해 플레이 사본을 만듭니다. SHA256SUMS.txt에 수록 파일의 지문이 있습니다.
+
+Python 3.13.14, Python Software Foundation 및 기여자 — licenses/Python-3.13.txt
+Tcl/Tk 8.6 — licenses/TclTk.txt
+PyInstaller 6.22.3 및 런타임 훅 — licenses/PyInstaller.txt 및 licenses/Apache-2.0.txt
+Noto Sans KR의 여덟 한글 글자를 키보드 안내용 도트로 제작했습니다. SIL Open Font License 1.1 — licenses/OFL-NotoSansKR.txt
+토아의 샷건 원음 및 편집 — licenses/Toa-shotgun-credits.txt
+타이틀 호명과 편집 — licenses/AbyssX4-title-voice-credits.txt
+source_review.zip에 설치기·게임 실행기와 배포 패치 복원 코드가 있습니다.

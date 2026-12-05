@@ -1,0 +1,16 @@
+토아 샷건 발사음 — 원음과 이용 조건
+
+20 gauge shotgun gunshot, michorvath, 2018-05-06
+https://freesound.org/people/michorvath/sounds/427595/
+
+원저작자가 Freesound에서 CC0 1.0 Universal로 공개한 산탄총 단발 녹음이다.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+사용한 원본은 Freesound가 제공하는 고음질 MP3 미리듣기이다.
+https://cdn.freesound.org/previews/427/427595_3094998-hq.mp3
+SHA-256 97a8f4893b910e3f43f3ccfcc5ea872af1da917937346f14b4114a74f1974c46
+
+AbyssX4에서는 발사 직전부터 실제 파열 구간 한 번을 잘랐다.
+게임 음량에서 들리도록 대역과 음량 변화를 조정하고 발사 강도에 따라 음높이와 잔향 길이를 달리했다.
+기본탄, 반충전·스톡탄, 완충·플라즈마탄에 각각 대응하며 게임 형식인 MS-ADPCM으로 인코딩했다.
+반충전에는 짧은 전기 방출음, 완충에는 낮아지는 플라즈마음을 직접 합성해 원래 발사음과 겹쳤다.
