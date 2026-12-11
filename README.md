@@ -2,11 +2,17 @@
 
 스텔라이브 4기 **어비스**가 스카이 라군에 출격합니다. 《어비스X4》는 Steam판 《록맨 X4》의 엑스와 제로를 시즈키 토아, 코가네 랑, 하나요 히요리, 토키노 메리로 바꿔 플레이하는 비공식 팬 모드입니다.
 
-**[Steam용 1.1.5 다운로드 (ZIP)](https://github.com/MelissaJSM/AbyssX4/releases/download/v1.1.5/AbyssX4_Steam_1.1.5.zip)** · [한국어 설치 안내](docs/INSTALL_STEAM.md) · [릴리스 노트와 체크섬](https://github.com/MelissaJSM/AbyssX4/releases/tag/v1.1.5)
+**[Steam용 1.1.8 다운로드 (ZIP)](https://github.com/MelissaJSM/AbyssX4/releases/download/v1.1.8/AbyssX4_Steam_1.1.8.zip)** · [한국어 설치 안내](docs/INSTALL_STEAM.md) · [릴리스 노트와 체크섬](https://github.com/MelissaJSM/AbyssX4/releases/tag/v1.1.8)
 
 [![어비스X4 트레일러 재생 · 네 멤버가 스카이 라군에 모인 그림](assets/showcase/trailer.jpg)](https://youtu.be/x8h-JcbRhfE)
 
 [유튜브에서 55초 실플레이 트레일러 보기](https://youtu.be/x8h-JcbRhfE)
+
+## 1.1.8 업데이트
+
+토아는 충전하면 탄피 모양 입자가 조준환으로 모이고, 히요리에게는 분홍 유령불이 피어오릅니다. 랑의 도깨비방망이는 호박색 호를 남기고, 메리의 곰인형 뒤에서는 마리오네트 실 두 가닥이 교차합니다. [충전 효과 비교](assets/showcase/held-charge.png) · [3연격 애니메이션](assets/showcase/melee-combo.webp)
+
+헌터베이스에서는 네 사람의 대화와 정면 출격 동작을 장비 40종에 맞춰 다시 그렸습니다. 일본판 캐릭터 선택에서는 메리의 앞머리 아래로 볼과 입이 보입니다. [헌터베이스 도트 시트](assets/sheets/hunter-base) · [메리 선택 화면 전후](assets/showcase/mary-selection.png)
 
 ## 네 사람을 만나려면
 
@@ -39,6 +45,6 @@
 
 ## 제작 자료
 
-[원화와 도트 모음](docs/ASSETS.md) · [설치기와 실행기 소스](platforms/steam) · [소스 실행과 빌드](docs/DEVELOPMENT.md) · [1.1.5 검수 기록](docs/VALIDATION.md) · [문제 제보](https://github.com/MelissaJSM/AbyssX4/issues)
+[원화와 도트 모음](docs/ASSETS.md) · [설치기와 실행기 소스](platforms/steam) · [소스 실행과 빌드](docs/DEVELOPMENT.md) · [1.1.8 검수 기록](docs/VALIDATION.md) · [문제 제보](https://github.com/MelissaJSM/AbyssX4/issues)
 
 원작 게임과 음악의 권리는 CAPCOM에, 캐릭터와 명칭의 권리는 스텔라이브 및 각 권리자에게 있습니다. 모드와 썸네일 제작에 AI를 일부 활용했습니다. [제작 크레디트](NOTICE.md) · [이용 조건](LICENSE.md) · [전작 클리셰X4](https://github.com/MelissaJSM/ClicheX4)

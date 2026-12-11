@@ -19,4 +19,10 @@
 | 코가네 랑 | [도깨비방망이와 기술](../assets/sprites/rang/normal) | [랑과 백호 랑의 탑승 자세](../assets/sheets/rang-rides.png) |
 | 토키노 메리 | [마리오네트 곰인형과 기술](../assets/sprites/mary/normal) | [메리와 블랙 메리](../assets/sheets/mary-costumes.png) |
 
-토아와 히요리의 노멀 제작 자료는 각각 206장입니다. 랑과 메리는 일반 동작·특수기·효과를 합쳐 각각 482장입니다. 각 파일은 작업 당시의 픽셀 크기와 팔레트를 보존했습니다. 도트와 원화의 이용 조건은 권리 안내를 확인하세요. [이용 조건](../LICENSE.md)
+토아와 히요리의 노멀 제작 자료는 각각 206장입니다. 랑과 메리는 일반 동작·특수기·효과를 합쳐 각각 484장입니다. 각 파일은 작업 당시의 픽셀 크기와 팔레트를 보존했습니다. 도트와 원화의 이용 조건은 권리 안내를 확인하세요. [이용 조건](../LICENSE.md)
+
+## 헌터베이스와 무기 효과
+
+헌터베이스 시트는 128×128픽셀 한 칸마다 게임 프레임 한 장을 담습니다. 가로는 게임의 자세 순서이며, 세로는 착장별로 한 줄입니다. 토아·히요리는 노멀, 획득한 한복 파츠 조합 15종, 재킷 수영복, 재킷을 벗은 수영복 순서입니다. 랑·메리는 노멀과 변신 두 줄입니다. [토아](../assets/sheets/hunter-base/toa.png) · [히요리](../assets/sheets/hunter-base/hiyori.png) · [랑](../assets/sheets/hunter-base/rang.png) · [메리](../assets/sheets/hunter-base/mary.png)
+
+충전 시트는 왼쪽 위부터 가로로 읽습니다. 처음 10칸은 흡수 입자, 마지막 4칸은 캐릭터 주위의 빛무리입니다. 랑과 메리의 검기 PNG는 각 캐릭터의 노멀 제작 자료에서 동작에 따라 `effects`, `special/effects`, `common/effects`에 나뉩니다. [토아 충전 시트](../assets/sheets/toa-charge.png) · [히요리 충전 시트](../assets/sheets/hiyori-charge.png) · [검기와 몸 동작 비교](../assets/showcase/weapon-sweeps.png)

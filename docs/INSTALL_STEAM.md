@@ -4,7 +4,7 @@ Windows용 **Mega Man X Legacy Collection 1**이 필요합니다. 검사한 게�
 
 ## 처음 설치할 때
 
-1. 릴리스의 **AbyssX4_Steam_1.1.5.zip**을 다운로드하고 ZIP 전체를 한 폴더에 풉니다. `AbyssX4.exe`, `patches.zip`, `설치목록.json`이 같은 곳에 있어야 합니다. [플레이용 ZIP 다운로드](https://github.com/MelissaJSM/AbyssX4/releases/download/v1.1.5/AbyssX4_Steam_1.1.5.zip)
+1. 릴리스의 **AbyssX4_Steam_1.1.8.zip**을 다운로드하고 ZIP 전체를 한 폴더에 풉니다. `AbyssX4.exe`, `patches.zip`, `설치목록.json`이 같은 곳에 있어야 합니다. [플레이용 ZIP 다운로드](https://github.com/MelissaJSM/AbyssX4/releases/download/v1.1.8/AbyssX4_Steam_1.1.8.zip)
 2. `AbyssX4.exe`를 실행합니다. **순정 게임 폴더**에는 Steam이 설치한 컬렉션 폴더를, **플레이 사본 폴더**에는 별도의 빈 폴더를 지정합니다. 순정 경로는 Steam 라이브러리에서 게임을 우클릭하고 **관리 → 로컬 파일 탐색**으로 열 수 있습니다.
 3. **통합 설치**가 끝나면 Steam에 로그인한 상태에서 **게임 실행**을 누릅니다.
 4. 컬렉션에서 X4에 커서를 두고 **X 키**를 눌러 판본을 고릅니다. **English US**는 토아·랑, **Japanese**는 히요리·메리입니다. X4 타이틀 화면에서는 **스페이스**나 **Z**로 들어갑니다. 판본을 다시 바꾸려면 컬렉션으로 돌아옵니다.
@@ -17,10 +17,10 @@ Windows용 **Mega Man X Legacy Collection 1**이 필요합니다. 검사한 게�
 
 ## 다운로드 확인
 
-다운로드한 ZIP의 SHA-256을 같은 릴리스의 `SHA256SUMS.txt`와 비교할 수 있습니다. PowerShell에서 ZIP이 있는 폴더를 열고 다음 명령을 실행하세요. [릴리스 첨부 파일](https://github.com/MelissaJSM/AbyssX4/releases/tag/v1.1.5)
+다운로드한 ZIP의 SHA-256을 같은 릴리스의 `SHA256SUMS.txt`와 비교할 수 있습니다. PowerShell에서 ZIP이 있는 폴더를 열고 다음 명령을 실행하세요. [릴리스 첨부 파일](https://github.com/MelissaJSM/AbyssX4/releases/tag/v1.1.8)
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\AbyssX4_Steam_1.1.5.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\AbyssX4_Steam_1.1.8.zip
 ```
 
-1.1.5 ZIP의 SHA-256은 `9e051587fac882763790b3c3546dbfaf9bc9665a7c19efcf2494c7f618c25c1a`입니다.
+1.1.8 ZIP의 SHA-256은 `f9e39b122b0fe03e59694d56f97fd7e5e386f36e30182686db89c80296848720`입니다.

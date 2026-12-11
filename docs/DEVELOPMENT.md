@@ -1,6 +1,6 @@
 # Steam 실행기 소스
 
-`platforms/steam/`에는 1.1.5 배포본의 `source_review.zip`에 들어 있는 Python 파일 25개와 설치 목록, 배포 패치의 SHA-256을 담은 `release_seal.json`이 있습니다. [공개 소스](../platforms/steam) · [Steam 배포본](https://github.com/MelissaJSM/AbyssX4/releases/tag/v1.1.5)
+`platforms/steam/`에는 1.1.8 배포본의 `source_review.zip`에 들어 있는 Python 파일 25개와 설치 목록, 배포 패치의 SHA-256을 담은 `release_seal.json`이 있습니다. [공개 소스](../platforms/steam) · [Steam 배포본](https://github.com/MelissaJSM/AbyssX4/releases/tag/v1.1.8)
 
 | 파일 | 역할 |
 | --- | --- |
